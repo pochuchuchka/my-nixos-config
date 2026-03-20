@@ -1,0 +1,1 @@
+Just my nixos configuration
